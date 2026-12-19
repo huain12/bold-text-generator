@@ -149,4 +149,4 @@ for u in urls: sm+='<url><loc>'+u+'</loc><changefreq>weekly</changefreq><priorit
 sm+='</urlset>'
 write('sitemap.xml',sm)
 write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'/sitemap.xml\n')
-print('pages',len(urls))
+write('google23948f65908bc3e6.html','google-site-verification: google23948f65908bc3e6.html');print('pages',len(urls))
