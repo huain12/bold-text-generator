@@ -71,7 +71,7 @@ def head(lang,slug,title,desc,depth):
  '<meta property="og:description" content="'+esc(desc)+'">'
  '<meta property="og:url" content="'+url(lang,slug)+'">'
  '<meta name="twitter:card" content="summary"><meta name="twitter:title" content="'+esc(title)+'">'
- '<meta name="theme-color" content="#6d28d9">'
+ '<meta name="msvalidate.01" content="737A5D822EC0D956A1491F20D425B243"><meta name="theme-color" content="#6d28d9">'
  '<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>𝐁</text></svg>">'
  '<link rel="stylesheet" href="'+pre+'style.css">'
  '<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False)+'</script>'
