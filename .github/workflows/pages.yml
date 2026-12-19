@@ -30,9 +30,10 @@ jobs:
           p.write_text(s,encoding='utf-8')
           print('app.js bytes',len(s))
           PY
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick fonts-dejavu-core
           python3 pins.py
           find _site -name index.html | wc -l
-          ls _site
+          ls _site/pins
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
