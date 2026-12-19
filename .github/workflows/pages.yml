@@ -30,7 +30,6 @@ jobs:
           p.write_text(s,encoding='utf-8')
           print('app.js bytes',len(s))
           PY
-          pip install --quiet pillow
           python3 pins.py
           find _site -name index.html | wc -l
           ls _site
