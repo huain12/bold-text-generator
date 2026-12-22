@@ -75,7 +75,7 @@ def head(lang,slug,title,desc,depth):
  '<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>𝐁</text></svg>">'
  '<link rel="stylesheet" href="'+pre+'style.css">'
  '<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False)+'</script>'
- '<script type="application/ld+json">'+json.dumps(faq,ensure_ascii=False)+'</script></head>')
+ '<script type="application/ld+json">'+json.dumps(faq,ensure_ascii=False)+'</script>'+('<script data-cfasync="false" src="https://abscloud.org/1/fd4664c3eddba4a34bbea98b428331d5"></script>' if lang=='en' and slug=='' else '')+'</head>')
 def faqs(lang,name):
  return [
  ('Is '+name+' free?','Yes. It is 100% free, unlimited, with no sign-up and no download.'),
