@@ -150,3 +150,13 @@ sm+='</urlset>'
 write('sitemap.xml',sm)
 write('robots.txt','User-agent: *\nAllow: /\nSitemap: '+BASE+'/sitemap.xml\n')
 write('google23948f65908bc3e6.html','google-site-verification: google23948f65908bc3e6.html');print('pages',len(urls))
+
+# Google Analytics gtag injection
+import pathlib as _pl, re as _re
+_GA = '<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-EQZFM4MF0B"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-EQZFM4MF0B\');</script>'
+for _p in _pl.Path('_site').rglob('*.html'):
+    _c = _p.read_text(errors='ignore')
+    if 'G-EQZFM4MF0B' not in _c:
+        _n = _re.sub(r'(<head[^>]*>)', lambda m: m.group(1) + '\n' + _GA, _c, count=1, flags=_re.I)
+        if _n != _c:
+            _p.write_text(_n)
